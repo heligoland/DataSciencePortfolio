@@ -17,6 +17,13 @@ A structured programme that built my core data science skill set from the ground
 | Finance Calculators | Command-line tool for computing investment returns (simple & compound interest) and bond repayments | Variables, control flow, input validation |
 | Task Manager | Multi-user task management system with role-based access control, reporting, and file-based persistence | OOP, file I/O, authentication, exception handling |
 
+#### Level 2 — Data Analytics and Exploration
+
+| Project | Description | Key Concepts |
+|---------|-------------|--------------|
+| Bookstore Inventory (ShelfTrack) | SQLite-backed inventory management system for a bookstore with relational tables for books and authors, and a text-based menu for CRUD operations | SQL, SQLite, relational databases, CRUD |
+| Automobile EDA | Exploratory data analysis on a 205-vehicle dataset — cleaning, visualisation, and comparison of price, fuel efficiency, engine size, and body style across manufacturers | EDA, data cleaning, Pandas, Matplotlib, Seaborn |
+
 #### Level 3 — Machine Learning
 
 | Project | Description | Key Concepts |
@@ -35,7 +42,7 @@ A structured programme that built my core data science skill set from the ground
 
 **Core Libraries:**
 
-- **Data:** Pandas, NumPy
+- **Data:** Pandas, NumPy, SQLite
 - **ML:** Scikit-learn (regression, classification, clustering, PCA)
 - **Deep Learning:** TensorFlow / Keras
 - **NLP:** spaCy, TextBlob
@@ -53,6 +60,8 @@ DataSciencePortfolio/
 │   │   ├── Finance Calculators
 │   │   └── Task Manager
 │   ├── Level 2 - Data Analytics and Exploration/
+│   │   ├── Bookstore Inventory (ShelfTrack) — SQLite CRUD system
+│   │   └── Automobile EDA — exploratory data analysis
 │   └── Level 3 - Machine Learning/
 │       ├── Linear Regression — Ames housing prices
 │       ├── Machine Learning — telco customer churn
