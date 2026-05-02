@@ -92,4 +92,5 @@ Open any `.ipynb` file with Jupyter Notebook or JupyterLab. The neural networks 
 
 ## Contact
 
-Annelli — [annelli.deyzel@gmail.com](mailto:annelli.deyzel@gmail.com)
+**LinkedIn**
+https://www.linkedin.com/in/annelli/
