@@ -1,0 +1,168 @@
+{
+  "rows_raw": 28332,
+  "rows_unique": 17590,
+  "n_train": 14072,
+  "n_test": 3518,
+  "stars": {
+    "1": 739,
+    "2": 453,
+    "3": 800,
+    "4": 3331,
+    "5": 12267
+  },
+  "classes": {
+    "Negative": 1192,
+    "Neutral": 800,
+    "Positive": 15598
+  },
+  "cut_offs": [
+    0.0,
+    0.1
+  ],
+  "cv": {
+    "Logistic regression (C=1)": {
+      "macro F1": 0.6310623590952265,
+      "std": 0.008588825380025773,
+      "accuracy": 0.8871514036011267
+    },
+    "  ... all stop words removed": {
+      "macro F1": 0.5821390885372035,
+      "std": 0.011307061440322567,
+      "accuracy": 0.8564518438005356
+    },
+    "  ... stop words removed, negations kept": {
+      "macro F1": 0.6145265478614426,
+      "std": 0.007354107405917797,
+      "accuracy": 0.8745024181301057
+    },
+    "Logistic regression (C=3)": {
+      "macro F1": 0.6377915470183976,
+      "std": 0.015926425264497165,
+      "accuracy": 0.9024297694476109
+    },
+    "Logistic regression (C=10)": {
+      "macro F1": 0.6321597470556439,
+      "std": 0.019202699756779625,
+      "accuracy": 0.9081858911481667
+    },
+    "Linear SVM (C=0.1)": {
+      "macro F1": 0.6262804812893819,
+      "std": 0.016320415486560547,
+      "accuracy": 0.9223993203230233
+    },
+    "Naive Bayes": {
+      "macro F1": 0.4925433892491594,
+      "std": 0.011023072434518754,
+      "accuracy": 0.9072628736550689
+    }
+  },
+  "selected": "Logistic regression (C=3)",
+  "test": {
+    "Always \"Positive\"": {
+      "accuracy": 0.8868675383740762,
+      "macro F1": 0.3133473937933112,
+      "F1 low": 0.31147323724360737,
+      "F1 high": 0.31525322145639795,
+      "Negative F1": 0.0,
+      "Neutral F1": 0.0,
+      "Positive F1": 0.9400421813799337,
+      "Negative recall": 0.0,
+      "Negative precision": 0.0
+    },
+    "TextBlob": {
+      "accuracy": 0.759806708357021,
+      "macro F1": 0.4406917498283927,
+      "F1 low": 0.41725830877772685,
+      "F1 high": 0.4666031001183043,
+      "Negative F1": 0.3143631436314363,
+      "Neutral F1": 0.13170731707317074,
+      "Positive F1": 0.8760047887805712,
+      "Negative recall": 0.24369747899159663,
+      "Negative precision": 0.44274809160305345
+    },
+    "TextBlob, tuned cut-offs": {
+      "accuracy": 0.7632177373507675,
+      "macro F1": 0.4396345391923299,
+      "F1 low": 0.4174898055787807,
+      "F1 high": 0.4593031263663492,
+      "Negative F1": 0.35687732342007433,
+      "Neutral F1": 0.08602150537634409,
+      "Positive F1": 0.8760047887805712,
+      "Negative recall": 0.40336134453781514,
+      "Negative precision": 0.32
+    },
+    "Trained model": {
+      "accuracy": 0.8999431495167709,
+      "macro F1": 0.637708670858201,
+      "F1 low": 0.608957184908199,
+      "F1 high": 0.6659311259016554,
+      "Negative F1": 0.6505050505050505,
+      "Neutral F1": 0.30945558739255014,
+      "Positive F1": 0.9531653746770026,
+      "Negative recall": 0.6764705882352942,
+      "Negative precision": 0.6264591439688716
+    }
+  },
+  "matrices": {
+    "TextBlob": [
+      [
+        58,
+        102,
+        78
+      ],
+      [
+        18,
+        54,
+        88
+      ],
+      [
+        55,
+        504,
+        2561
+      ]
+    ],
+    "Trained model": [
+      [
+        161,
+        29,
+        48
+      ],
+      [
+        33,
+        54,
+        73
+      ],
+      [
+        63,
+        106,
+        2951
+      ]
+    ]
+  },
+  "groups": {
+    "Batteries": {
+      "reviews": 1614.0,
+      "actual negatives": 179.0,
+      "macro F1": 0.6674077628680829,
+      "Negative recall": 0.7541899441340782,
+      "Positive reviews called Negative": 0.035048471290082026
+    },
+    "Other products": {
+      "reviews": 1904.0,
+      "actual negatives": 59.0,
+      "macro F1": 0.5650079237552527,
+      "Negative recall": 0.4406779661016949,
+      "Positive reviews called Negative": 0.008993816750983699
+    }
+  },
+  "battery_share_reviews": 0.4731097214326322,
+  "battery_share_negative": 0.7978187919463087,
+  "battery_rate": 0.11427541456380677,
+  "other_rate": 0.026003452740612863,
+  "similarity": {
+    "Same complaint": 0.7127465605735779,
+    "Opposite opinions": 0.9729517698287964,
+    "Unrelated": 0.6726502776145935,
+    "random": 0.9008883833885193
+  }
+}

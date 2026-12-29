@@ -32,7 +32,7 @@ A structured programme that built my core data science skill set from the ground
 | Customer Churn Prediction | End-to-end ML pipeline predicting telecom customer churn using Logistic Regression and Random Forest on 7,000+ records | Classification, feature scaling, accuracy/precision/recall |
 | US Arrests Clustering & PCA | Unsupervised analysis of crime data across 50 US states using PCA, K-Means, and hierarchical clustering | Dimensionality reduction, silhouette analysis, dendrograms |
 | LSTM Slogan Generator | Bidirectional LSTM trained on 6,000+ business slogans to generate and classify slogans by industry | Deep learning, embeddings, sequence modelling, Keras |
-| Sentiment Analysis | NLP pipeline analysing sentiment in 28,000+ Amazon product reviews using spaCy and TextBlob | Text preprocessing, polarity/subjectivity, word vectors |
+| Sentiment Analysis | Classifies 17,500+ distinct Amazon reviews as positive, neutral or negative. A trained model finds 68% of negative reviews, against 24% for a TextBlob baseline | Text classification, TF-IDF, class imbalance, cross-validation, error analysis |
 
 ---
 
@@ -78,15 +78,17 @@ New project folders will be added at the top level as I explore independent work
 ## Getting Started
 
 ```bash
-git clone https://github.com/<your-username>/DataSciencePortfolio.git
+git clone https://github.com/heligoland/DataSciencePortfolio.git
 cd DataSciencePortfolio
 
-pip install numpy pandas scikit-learn matplotlib seaborn scipy tensorflow spacy spacytextblob tabulate
+pip install jupyter numpy pandas scikit-learn matplotlib seaborn scipy tensorflow spacy spacytextblob tabulate reportlab
 
 python -m spacy download en_core_web_md
 ```
 
 Open any `.ipynb` file with Jupyter Notebook or JupyterLab. The neural networks project runs best on **Google Colab** for GPU support.
+
+The sentiment analysis project has its own `requirements.txt` with the exact versions used. Its dataset is too large for GitHub: download `Datafiniti_Amazon_Consumer_Reviews_of_Amazon_Products_May19.csv` from [Kaggle](https://www.kaggle.com/datasets/datafiniti/consumer-reviews-of-amazon-products) and place it in the repository root.
 
 ---
 

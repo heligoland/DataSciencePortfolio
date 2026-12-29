@@ -1,0 +1,7 @@
+# Large dataset (over GitHub's 100 MB limit): download it from Kaggle
+Datafiniti_Amazon_Consumer_Reviews_of_Amazon_Products_May19.csv
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
