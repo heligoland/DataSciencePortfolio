@@ -29,7 +29,7 @@ A structured programme that built my core data science skill set from the ground
 | Project | Description | Key Concepts |
 |---------|-------------|--------------|
 | House Price Prediction | Multiple linear regression model predicting sale prices on the Ames Housing dataset (2,930 properties, 81 features) | Linear regression, train/test split, MSE, R² |
-| Customer Churn Prediction | End-to-end ML pipeline predicting telecom customer churn using Logistic Regression and Random Forest on 7,000+ records | Classification, feature scaling, precision/recall/F1 |
+| Customer Churn Prediction | End-to-end ML pipeline predicting telecom customer churn using Logistic Regression and Random Forest on 7,000+ records | Classification, feature scaling, accuracy/precision/recall |
 | US Arrests Clustering & PCA | Unsupervised analysis of crime data across 50 US states using PCA, K-Means, and hierarchical clustering | Dimensionality reduction, silhouette analysis, dendrograms |
 | LSTM Slogan Generator | Bidirectional LSTM trained on 6,000+ business slogans to generate and classify slogans by industry | Deep learning, embeddings, sequence modelling, Keras |
 | Sentiment Analysis | NLP pipeline analysing sentiment in 28,000+ Amazon product reviews using spaCy and TextBlob | Text preprocessing, polarity/subjectivity, word vectors |
